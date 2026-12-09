@@ -2,14 +2,21 @@ package com.practice;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.BeforeEach;
 
 class CalculatorTest{
-@Test
-void shouldReturnZeroForEmptyString() {
-
-    Calculator calculator = new Calculator();
-
-    assertEquals(0, calculator.add(""));
-}
+    private Calculator calculator;
+    @BeforeEach
+    void setup(){
+        calculator=new Calculator();
+    }
+    @Test
+    void shouldReturnZeroForEmptyString() {
+        assertEquals(0, calculator.add(""));
+    }
+    @Test
+    void shouldReturnSingleNumber(){
+        assertEquals(5, calculator.add("5"));
+    }
     
 }
