@@ -6,7 +6,7 @@ public class Calculator{
             return 0;
         }
         
-        String[] values = numbers.split(",");
+        String[] values = numbers.split("[,\n]");
 
         int sum=0;
 
