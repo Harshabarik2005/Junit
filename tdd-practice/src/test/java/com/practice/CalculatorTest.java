@@ -10,13 +10,20 @@ class CalculatorTest{
     void setup(){
         calculator=new Calculator();
     }
+
     @Test
     void shouldReturnZeroForEmptyString() {
         assertEquals(0, calculator.add(""));
     }
+
     @Test
     void shouldReturnSingleNumber(){
         assertEquals(5, calculator.add("5"));
+    }
+
+    @Test
+    void shouldAddTwoCommaSeperatedNumbers(){
+        assertEquals(6, calculator.add("1,5"));
     }
     
 }
